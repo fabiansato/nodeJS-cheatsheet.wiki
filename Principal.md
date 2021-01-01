@@ -5,10 +5,11 @@
 
 ¿Quién usa NodeJS?
 
-Más tecnologías y frameworks basados en NodeJS 2. Instalación de NodeJS
+Más tecnologías y frameworks basados en NodeJS 
+
+2. Instalación de NodeJS
 
 Instalación de NodeJS en Windows, Linux y Mac Probando los primeros comandos NodeJS
-
 
 3. Características fundamentales de Node.JS Un Javascript "sin restricciones" Programación Asíncrona
 Problema del código piramidal Programación orientada a eventos (POE)
