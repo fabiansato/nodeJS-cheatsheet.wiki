@@ -1,0 +1,8 @@
+
+Existen varios ejemplos de sitios y empresas que ya están usando Node en sitios en producción. Uno de ellos es LinkedIn, la plataforma de contacto entre profesionales a modo de red social. Al pasar a NodeJS, LinkedIn ha reducido sensiblemente el número de servidores que tenían en funcionamiento para dar servicio a sus usuarios, específicamente de 30 servidores a 3.
+
+Lo que sí queda claro es que NodeJS tiene un footprint de memoria menor. Es decir, los procesos de NodeJs ocupan niveles de memoria sensiblemente menores que los de otros lenguajes, por lo que los requisitos de servidor para atender al mismo número de usuarios son menores. Por aproximar algo, podríamos llegar a tener 1.000 usuarios conectados a la vez y el proceso de NodeJS ocuparía solamente 5 MB de memoria. Al final, todo esto se traduce en que empresas grandes pueden tener un ahorro importante en costos de infraestructura.
+
+Otros ejemplos, además de LinkedIn son eBay, Microsoft, empresas dedicadas a hosting como Nodester o Nodejitsu, redes sociales como Geekli.st, y muchos más. Podemos obtener más referencias acerca de casos de uso y empresas que implementan NodeJS en el enlace nodeknockout.com que es un concurso mundial de aplicaciones en Node.
+
+Además de la gran actividad en Internet, el concurso mundial de aplicaciones Node Knockout, la comunidad de Node tiene una cita anualmente con el ciclo de conferencias NodeConf (http://www.nodeconf.com), donde se presentan todos los avances de la plataforma, o con la JSConf (http://jsconf.com), un evento para desarrolladores deJavaScript donde la plataforma es protagonista de muchas de las conferencias que se realizan.
