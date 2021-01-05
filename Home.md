@@ -9,7 +9,8 @@
 
 ## 1.2. Instalación de NodeJS
 
-1.2.1 Instalación de NodeJS en Windows, Linux y Mac Probando los primeros comandos NodeJS
+1.2.1 Instalación de NodeJS en Windows, Linux y Mac 
+1.2.2 Probando los primeros comandos NodeJS
 
 ## 1.3. Características fundamentales de Node.JS 
 1.3.1 Un Javascript "sin restricciones" 
