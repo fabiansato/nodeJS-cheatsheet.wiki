@@ -39,15 +39,16 @@
 
 -------------------
 <img src="https://fabiansato.github.io/logos/nodeexpress.png">
+
 [2.1 API REST.](https://github.com/fabiansato/nodeJS-cheatsheet/wiki/2.1-API-REST)
 
 [2.2 Express – De qué estamos hablando.](https://github.com/fabiansato/nodeJS-cheatsheet/wiki/2.2-Express-%E2%80%93-De-qu%C3%A9-estamos-hablando)
 
-[2.3 Express – Primeros pasos.](
+[2.3 Express – Primeros pasos.](https://github.com/fabiansato/nodeJS-cheatsheet/wiki/2.3-Express-%E2%80%93-Primeros-pasos)
 
-[2.4 Express – Hello World!.](
+[2.4 Express – Hello World!.](https://github.com/fabiansato/nodeJS-cheatsheet/wiki/2.4-Express-%E2%80%93-Hello-World!)
 
-[2.5 Express – Generator.](
+[2.5 Express – Generator.](https://github.com/fabiansato/nodeJS-cheatsheet/wiki/2.5-Express-%E2%80%93-Generator)
 
 2.6 Express – Estructura de directorio.](
 
