@@ -8,7 +8,7 @@
 
 [1.1.3 Más tecnologías y frameworks basados en NodeJS ](https://github.com/fabiansato/nodeJS-cheatsheet/wiki/1.1.3-M%C3%A1s-tecnolog%C3%ADas-y-frameworks-basados-en-NodeJS)
 
-## 1.2. Instalación de NodeJS](https://github.com/fabiansato/nodeJS-cheatsheet/wiki/1.2.-Instalaci%C3%B3n-de-NodeJS)
+## 1.2. [Instalación de NodeJS](https://github.com/fabiansato/nodeJS-cheatsheet/wiki/1.2.-Instalaci%C3%B3n-de-NodeJS)
 
 [1.2.1 Instalación de NodeJS en Windows, Linux y Mac ](https://github.com/fabiansato/nodeJS-cheatsheet/wiki/1.2.1-Instalaci%C3%B3n-de-NodeJS-en-Windows,-Linux-y-Mac)
 
