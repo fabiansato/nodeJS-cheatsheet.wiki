@@ -70,5 +70,8 @@
 
 -------------------
 [1. Mysql]()
+
 [2. Integración con Angular]()
+
 [3. Integración con React JS]()
+
