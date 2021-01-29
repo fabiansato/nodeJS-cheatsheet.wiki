@@ -7,6 +7,9 @@
 [1.1.2 ¿Quién usa NodeJS?](https://github.com/fabiansato/nodeJS-cheatsheet/wiki/1.1.2-%C2%BFQui%C3%A9n-usa-NodeJS%3F)
 
 [1.1.3 Más tecnologías y frameworks basados en NodeJS ](https://github.com/fabiansato/nodeJS-cheatsheet/wiki/1.1.3-M%C3%A1s-tecnolog%C3%ADas-y-frameworks-basados-en-NodeJS)
+[1.1.4 Ventajas Nodejs](https://github.com/fabiansato/nodeJS-cheatsheet/wiki/1.1.4-Ventajas-Nodejs)
+[1.1.5 Motor V8 de Chrome](https://github.com/fabiansato/nodeJS-cheatsheet/wiki/1.1.5-Motor-V8-de-Chrome)
+[1.1.6 QUE SE NECESITA PARA CORRER UN SERVIDOR](https://github.com/fabiansato/nodeJS-cheatsheet/wiki/1.1.6-QUE-SE-NECESITA-PARA-CORRER-UN-SERVIDOR)
 
 ## 1.2. [Instalación de NodeJS](https://github.com/fabiansato/nodeJS-cheatsheet/wiki/1.2.-Instalaci%C3%B3n-de-NodeJS)
 
